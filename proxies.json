@@ -10,6 +10,17 @@
       "link": "https://t.me/proxy?server=www.download-fast.co.uk&port=443&secret=dd10dadd1e7c27a20098abb5bf53ca26a8",
       "ping": 45,
       "secret": "dd10dadd1e7c27a20098abb5bf53ca26a8"
+    },
+    {
+      "id": "689450c3-4b6e-4a8f-9b9e-cc1dd0624525",
+      "name": "67",
+      "type": "MTProto",
+      "hostname": "2.144.22.172",
+      "port": 2053,
+      "description": "67",
+      "link": "https://t.me/proxy?server=2.144.22.172&port=2053&secret=79e7010200010007f0030386e24c3add",
+      "ping": 25,
+      "secret": "79e7010200010007f0030386e24c3add"
     }
   ]
 }
