@@ -2,7 +2,7 @@
   "proxies": [
     {
       "id": "acac1c26-aeb0-4b81-8ddb-d63db1f27243",
-      "name": "Proxy  666",
+      "name": "Proxy67",
       "type": "MTProto",
       "hostname": "www.download-fast.co.uk",
       "port": 443,
